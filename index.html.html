@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>गेहूँ उपज कैलकुलेटर</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: green;
+    }
+
+    input {
+      padding: 12px;
+      font-size: 18px;
+      width: 80%;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 18px;
+      margin-top: 15px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 8px;
+    }
+
+    h2 {
+      margin-top: 20px;
+      color: #333;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>🌾 गेहूँ उपज कैलकुलेटर</h1>
+
+  <p>रकबा (हेक्टेयर) डालें:</p>
+  <input type="number" id="area" placeholder="जैसे 1.5">
+
+  <br>
+  <button onclick="calc()">गणना करें</button>
+
+  <h2 id="result"></h2>
+
+  <div class="footer">
+    – वैष्णव कम्प्यूटर्स, सोयतकलां<br>
+    📞 7869837462
+  </div>
+</div>
+
+<script>
+function calc() {
+  var area = document.getElementById("area").value;
+
+  if(area === "" || area <= 0){
+    document.getElementById("result").innerHTML = "कृपया सही रकबा डालें";
+    return;
+  }
+
+  var result = area * 40;
+
+  document.getElementById("result").innerHTML =
+    "अनुमानित उपज: " + result + " क्विंटल";
+}
+</script>
+
+</body>
+</html>
